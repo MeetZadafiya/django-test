@@ -1,5 +1,6 @@
 services:
   django:
     build: .
+    image: test-django
     ports:
       - "8000:8000"
